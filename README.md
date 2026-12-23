@@ -1,17 +1,20 @@
-# sand_timer
+# Jam Pasir 60 Detik
 
-A new Flutter project.
+Penghitung waktu 60 detik berbentuk jam pasir.
 
-## Getting Started
+## Dua Angka
 
-This project is a starting point for a Flutter application.
+- **Angka atas:** sisa waktu, berkurang dari 60 ke 0.
+- **Angka bawah:** waktu yang sudah berjalan, bertambah dari 0 ke 60.
 
-A few resources to get you started if this is your first Flutter project:
+Jumlah keduanya selalu 60. Saat angka atas mencapai 0, status menjadi **Selesai**.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Tiga Tombol
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- **Mulai:** menjalankan hitungan. Hanya bisa ditekan saat status **Siap**.
+- **Reverse:** membalik jam pasir. Angka atas dan bawah bertukar, lalu hitungan langsung berjalan. Contoh: 40/20 menjadi 20/40.
+- **Undo:** mengulang dari awal. Angka kembali ke 60/0 dan status menjadi **Siap**.
+
+Reverse dan Undo baru aktif setelah Mulai ditekan.
+
+**Catatan:** jika Reverse ditekan saat angka atas masih 60, hitungan langsung **Selesai**.
